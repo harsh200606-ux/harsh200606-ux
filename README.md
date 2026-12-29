@@ -1,83 +1,46 @@
+<div align="center">
 
 # Hey, I'm Harshvardhan Rao 👋
 
 ### 🎓 B.Tech AI & Machine Learning Student | Python Developer
 
-I'm passionate about building practical applications in AI/ML, computer vision, cybersecurity, and software development.
+I build practical applications in AI/ML, computer vision, cybersecurity and software development.<br>
+Open to **internships, hackathons and collaboration**.
 
-- 🤖 Exploring Machine Learning and Deep Learning
-- 🔐 Building cybersecurity and threat intelligence projects
-- 💻 Developing AI-powered developer tools
-- 🚀 Interested in internships, hackathons, and collaboration
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harsh200606-ux)
+
+</div>
 
 ---
 
 ## 🛠️ Tech Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<div align="center">
+
+![Tech Stack](https://skillicons.dev/icons?i=python,js,ts,html,css,react,fastapi,flask,tensorflow,sklearn,mongodb,git&perline=6)
+
+</div>
 
 ---
 
-## 🚀 My Projects
+## 🚀 Featured Projects
 
-### 🔐 CTI Cyber Scan
-Cyber threat intelligence application that analyzes IP addresses and URLs using VirusTotal and stores results in MongoDB.
+| Project | What it does | Tech |
+|---|---|---|
+| 🔐 [**CTI Cyber Scan**](https://github.com/harsh200606-ux/cti-cyber-scan) | Analyzes IP addresses and URLs with VirusTotal and stores the results | Python, Flask, VirusTotal API, MongoDB |
+| 🤖 [**AI Developer Copilot**](https://github.com/harsh200606-ux/developer-copilot) *(in development)* | Platform for code analysis and AI-assisted development | React, TypeScript, Python, FastAPI, MongoDB |
 
-**Tech:** Python · Flask · VirusTotal API · MongoDB
+### More Projects
 
-[View Project](https://github.com/harsh200606-ux/cti-cyber-scan)
-
-### 🤖 AI Developer Copilot
-An AI-powered developer platform currently in development, built to support code analysis and AI-assisted development.
-
-**Tech:** React · TypeScript · Python · FastAPI · MongoDB
-
-[View Project](https://github.com/harsh200606-ux/developer-copilot)
-
-### 🧠 Text Summarization
-A TensorFlow-based natural language processing project focused on automatic text summarization.
-
-**Tech:** Python · TensorFlow · NLP
-
-### 👁️ YOLO Object Detection
-Computer vision practice using Ultralytics YOLO for object detection in images.
-
-**Tech:** Python · YOLO · Computer Vision
-
-### 🏠 House Price Prediction
-A machine learning regression project with Flask integration.
-
-**Tech:** Python · Scikit-learn · Flask
-
-### 🎵 Spotify Clone
-A music streaming interface built for frontend development practice.
-
-**Tech:** HTML · CSS · JavaScript
-
-### 🌊 Marine Mine Detection
-Planned project to classify known underwater mine types using side-scan sonar imagery.
-
-**Tech:** Python · Deep Learning · Computer Vision
+| Project | What it does | Tech |
+|---|---|---|
+| 🧠 **Text Summarization** | Automatic text summarization | Python, TensorFlow, NLP |
+| 👁️ **YOLO Object Detection** | Object detection in images with Ultralytics YOLO | Python, YOLO |
+| 🏠 **House Price Prediction** | Regression model with Flask integration | Python, Scikit-learn, Flask |
+| 🎵 **Spotify Clone** | Music streaming interface for frontend practice | HTML, CSS, JavaScript |
+| 🌊 **Marine Mine Detection** *(planned)* | Classifying known underwater mine types from side-scan sonar images | Python, Deep Learning |
 
 ---
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=harsh200606-ux&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harsh200606-ux&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-
 
 ## 🎯 Currently Learning
 
@@ -88,17 +51,17 @@ Planned project to classify known underwater mine types using side-scan sonar im
 
 ---
 
-## 🤝 Connect With Me
+## 📊 GitHub Stats
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harsh200606-ux)
+<div align="center">
 
----
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=harsh200606-ux&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harsh200606-ux&layout=compact&theme=tokyonight&hide_border=true)
+
+## 🐍 My Contributions
+
+![Snake animation](https://raw.githubusercontent.com/harsh200606-ux/harsh200606-ux/output/github-contribution-grid-snake.svg)
 
 ⭐ *Build. Learn. Experiment. Repeat.*
 
----
-
-
-## 🐍 My GitHub Contributions
-
-![Snake animation](https://raw.githubusercontent.com/harsh200606-ux/harsh200606-ux/output/github-contribution-grid-snake.svg)
+</div>
